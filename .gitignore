@@ -1,0 +1,5 @@
+# Local credentials & settings (never commit!)
+config.json
+
+# Runtime logs
+*.log

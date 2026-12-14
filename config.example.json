@@ -1,0 +1,12 @@
+{
+  "PortalHost": "192.168.100.1",
+  "StatusUrl": "http://192.168.100.1/status",
+  "LoginUrl": "http://192.168.100.1/login",
+  "LogoutUrl": "http://192.168.100.1/logout?",
+  "Username": "YOUR_USERNAME",
+  "Password": "YOUR_PASSWORD",
+  "CheckIntervalSeconds": 10,
+  "StatusPollIntervalSeconds": 60,
+  "RefreshBeforeExpirySeconds": 120,
+  "MaxLogLines": 500
+}
